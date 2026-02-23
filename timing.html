@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>timing</title>
+</head>
+<body>
+
+    <!--Creamos un botón-->
+     
+    <!--<button id="btn">Iniciar</button>-->
+    <button id="btn-detener">Detener</button>
+
+
+
+    <script>
+
+        //------setTimeout();
+
+        function saludo() {
+            alert('Hola Mundo')
+        }
+
+        //setTimeout(saludo, 3000)
+
+        //document.getElementById('btn').addEventListener('click', function(){
+        //    setTimeout(saludo, 3000)
+        //})
+
+
+        //-----setInterval
+        intervalo = setInterval(saludo, 3000);
+        //clearInterval(intervalo)
+
+        document.getElementById('btn-detener').addEventListener('click',function(){
+            clearInterval(intervalo)
+        })
+
+
+    </script>
+</body>
+</html>

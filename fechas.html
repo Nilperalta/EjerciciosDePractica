@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fechas</title>
+</head>
+<body>
+    
+    <p id="fecha"></p>
+
+<script>
+
+    /*
+        //Creamos un objeto de tipo Date() y lo guardamos en  la variable fecha
+        var fecha = new Date();
+        document.write(fecha);
+
+        //Para mostrar en consola punto por punto
+        console.log(fecha.getHours()+ ' Horas');
+        console.log(fecha.getMinutes()+ ' Minutos');
+        console.log(fecha.getSeconds()+ ' Segundos');
+
+
+        //Para mostrar en consola día/ mes /año
+        var semana = ['Domingo', 'Lunes', 'Martes', 'Miercoles', 'Jueves' , 'Viernes', 'Sabado'];
+        console.log('Día: '+ semana[fecha.getDay()]);
+        // console.log(fecha.getDate());
+        console.log('Mes: '+ fecha.getMonth());
+        console.log('Año: '+ fecha.getFullYear());
+    */
+
+    function mostrarTiempo(){
+        var fecha = new Date();
+        var parrafo = document.getElementById('fecha');
+        parrafo.innerHTML = fecha;
+    }
+
+    setInterval(mostrarTiempo, 1000)
+
+
+
+</script>
+</body>
+</html>

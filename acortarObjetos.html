@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuevas formas de trabajar con Objetos</title>
+</head>
+<body>
+    
+    <script>
+
+        const crearObjeto = (nombre, edad) => {
+            return {
+                nombre: nombre,
+                edad: edad,
+                mostrarInfo: () =>{
+                    return `${nombre} tiene ${edad} años`
+                }
+            }
+        }
+        console.log(crearObjeto('Alex', 18).mostrarInfo());
+    </script>
+
+
+</body>
+</html>

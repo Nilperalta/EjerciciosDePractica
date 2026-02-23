@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clases y herencia</title>
+</head>
+<body>
+    
+    <script>
+        
+        class Usuario {
+            //Método especial
+            constructor(nombre,edad,correo){
+
+                //Creamos propiedades o atributos
+                this.nombre = nombre,
+                this.edad = edad,
+                this.correo = correo;
+            }
+
+            //Creamos mètodos (funciones)
+            mostrarSaludo(mensaje){
+                return mensaje;
+            }
+
+            mostrarInformacion(){
+                return `
+                    Nombre: ${this.nombre} <br>
+                    Edad: ${this.edad} <br>
+                    Correo: ${this.correo} <br>
+                    <hr>
+                `;
+            }
+
+        }
+
+        //Herencia
+        class Estudiante extends Usuario{
+            constructor(nombre,edad,correo, profesion){
+
+                //llama al método constructor del objeto padre
+                super(nombre,edad,correo);
+                this.profesion = profesion;
+            }
+
+            mostrarInformacion(){
+                return `
+                    Nombre: ${this.nombre} <br>
+                    Edad: ${this.edad} <br>
+                    Correo: ${this.correo} <br>
+                    Carrera: ${this.profesion} <br>
+                    <hr>
+                `;
+            }
+        }
+
+
+        //Creamos un sujeto llamado 'Alex' y queremos que sea un nuevo
+        //usuario
+        const alex = new Estudiante('Alexander', 23, 'correo@correo.com', 'Doctor');
+        document.write(alex.mostrarInformacion());
+
+        //const anto = new Usuario('Antonella', 18, 'correo2@correo.com');
+        //document.write(anto.mostrarInformacion());
+
+        
+
+
+    </script>
+
+
+</body>
+</html>

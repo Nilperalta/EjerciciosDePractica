@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuevos métodos para cadenas de texto y arreglos</title>
+</head>
+<body>
+
+    <script>
+
+        //MÉTODOS PARA LA CADENA DE TEXTO
+
+        //startWith (con que empieza)
+        const texto = 'Hola Alex Mundo';
+        console. log(texto. toLowerCase() .startsWith('h'));
+
+        //endWith (con que termina)
+        console.log(texto. toLowerCase() .endsWith('o'));
+
+        //includes (busca si existe la palabra en la cadena de texto)
+        console.log(texto.includes('Alex'))
+
+
+
+        //MÉTODOS PARA LOS ARREGLOS
+
+        const amigos = ['Freddy', 'Cristian','Jorge', 'Joel', 'Alexander']
+        
+        console.log(amigos.includes('Jorge'))
+
+        //Find(ejecutar una función por cada elemento) busca
+        console.log(amigos.find( amigo => amigo.length>6 ));
+
+        //Find(busca por indice) por núnero
+        console.log(amigos.findIndex( amigo => amigo.length> 6 ));
+
+    </script>
+    
+</body>
+</html>

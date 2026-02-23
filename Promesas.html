@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Promesas</title>
+  </head>
+  <body>
+    <script>
+
+      //creando un promesa
+      const promesa = new Promise((resolve, reject) => {
+        
+        //Acción que se ejecutará
+
+        const exito = true;
+        if (exito) {
+          resolve();
+        } else {
+          reject();
+        }
+      });
+
+      promesa.then(() => {
+        alert("La operación tuvo exito");
+      });
+
+      promesa.catch(() => {
+        alert("La operación no tuvo exito");
+      });
+
+    </script>
+  </body>
+</html>

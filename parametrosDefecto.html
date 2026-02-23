@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parámetro por defecto</title>
+</head>
+<body>
+    <script>
+        //pasámos los parámetros por defecto
+        function registrarUsuario(nombre, pais = 'No especificado', correo, telefono = 'No especificado'){
+            return `Nombre: ${nombre}, Pais: ${pais}, Correo: ${correo}, Telefono: ${telefono}` ;
+        }
+        console.log(registrarUsuario('Alexander', undefined,'correo@correo.com'));
+
+    </script>
+</body>
+</html>

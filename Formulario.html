@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+    <form action="" name="formulario" id="formulario">
+        <input type="text" name="nombre" placeholder="nombre">
+
+        <input type="radio" name="sexo" id="hombre">
+        <label for="hombre">Hombre</label>
+
+        <input type="radio" name="sexo" id="mujer">
+        <label for="mujer">Mujer</label>
+
+        <input type="checkbox" name="terminos" id="terminos">
+        <label for="terminos">Terminos y Condiciones</label>
+
+        <input type="submit" value="Enviar">
+    </form>
+
+    <script>
+        var formulario = document.getElementById('formulario');
+
+        //acceder al input por su nombre
+        var nombre = formulario.nombre;
+        var sexo = formulario.sexo;
+        var terminos = formulario.terminos;
+
+        function validar (e){
+            
+            //validamos el nombre
+            if (nombre.value.length > 12) {
+                alert('Máximo de caracteres permitidos');
+                e.preventDefault();
+            }else if(nombre.value == ''){
+                alert('Por favor ingresa un nombre');
+                e.preventDefault();
+            }
+
+            //validamps los radio button
+            if (sexo[0].checked == false && sexo[1].checked == false) {
+                alert('Por favor ingresa un tipo de sexo');
+                e.preventDefault();
+            }
+
+            //Validamos los términos y condiciones
+            if (terminos.checked == false) {
+                alert('Por favor acepta los términos y condiciones');
+                e.preventDefault();
+            }
+
+        }
+
+        //Evento que se ejecuta al enviar el formulario
+        formulario.addEventListener('submit', validar)
+
+
+
+    </script>
+
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destructurar Objetos</title>
+</head>
+<body>
+    <script>
+
+        const usuario = {
+            nombre: 'Alexander',
+            correo: 'correo@correo.com',
+            edad:23,
+            pais: 'Argentina',
+            profesion: 'Desarrollador web'
+        }
+
+        const {nombre, edad, pais} = usuario;
+
+        document.write(pais);
+
+    </script>
+</body>
+</html>

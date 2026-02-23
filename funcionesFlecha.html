@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funciones de Tipo Flecha</title>
+</head>
+<body>
+    
+    <script>
+
+        const nombres = ['Cristian', 'Freddy', 'Jorge', 'Alex'];
+
+        //const numero_caracteres = nombres.map(function(nombre){
+        //    console.log(`${nombre} tiene ${nombre.length} letras`)
+        //});
+
+        const numero_caracteres2 = nombres.map( (nombre) => `${nombre} tiene ${nombre.length} letras`);
+
+        console.log(numero_caracteres2);
+
+    </script>
+</body>
+</html>
